@@ -14,11 +14,18 @@ public class prime {
         System.out.println("Prime number");
       }
       else{
-           for(int i = 2; i<=n-1; i++){
+        //    for(int i = 2; i<=n-1; i++){
+        //         if (n%i==0) {
+        //             isPrime = false;
+        //         }
+        //       }
+        //   optimized code math.sqrt(n)
+         for(int i = 2; i<Math.sqrt(n); i++){
                 if (n%i==0) {
                     isPrime = false;
                 }
               }
+    
 
                 if(isPrime==true){
                     System.out.println("Prime number");
@@ -27,6 +34,7 @@ public class prime {
                 }
 
             }
+            sc.close();
       
     }
 }
